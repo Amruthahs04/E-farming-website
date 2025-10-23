@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - E-Farming website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">E-Farming website</h2>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="search">
+                <input class="srch" type="search" name="" placeholder="Type to search">
+                <button class="btn">Search</button>
+            </div>
+        </div>
+        <div class="content">
+            <h1 style="color:  rgb(61, 95, 10);">Our Products</h1>
+            <p class="par">
+                Browse our selection of fresh crops directly from the farmers. Each product is carefully grown and harvested to ensure the best quality for our customers.
+            </p>
+            <div class="product-list">
+                <div class="product-item">
+                    <img src="https://images.pexels.com/photos/54084/wheat-grain-agriculture-seed-54084.jpeg?cs=srgb&dl=wheat-kernels-54084.jpg&fm=jpg" alt="Wheat" class="product-img">
+                    <h2>Wheat</h2>
+                    <p class="price">₹80 for 1kg</p>
+                    <button class="btn">Buy Now</button>
+                </div>
+                <div class="product-item">
+                    <img src="https://food.fnr.sndimg.com/content/dam/images/food/fullset/2023/6/28/fresh-corn-on-the-cob-partially-shucked-on-dark-background.jpg.rend.hgtvcom.1280.1280.suffix/1687987003387.jpeg" alt="Corn" class="product-img">
+                    <h2>Corn</h2>
+                    <p class="price">₹40 for 1kg</p>
+                    <button class="btn">Buy Now</button>
+                </div>
+                <div class="product-item">
+                    <img src="https://www.savoryexperiments.com/wp-content/uploads/2016/02/dreamstime_xl_26152819.jpg" alt="Rice" class="product-img">
+                    <h2>Rice</h2>
+                    <p class="price">₹90 for 2kg</p>
+                    <button class="btn">Buy Now</button>
+                </div>
+                <div class="product-item">
+                    <img src="http://thumbs.dreamstime.com/z/soybeans-2452746.jpg" alt="Soybeans" class="product-img">
+                    <h2>Soybeans</h2>
+                    <p class="price">₹3800 per quintal</p>
+                    <button class="btn">Buy Now</button>
+                </div>
+                <div class="product-item">
+                    <img src="https://gardenandhappy.com/wp-content/uploads/2018/10/food-fresh-tomatoes-162830.jpg" alt="Soybeans" class="product-img">
+                    <h2>Tomato</h2>
+                    <p class="price">₹3000 per quintal</p>
+                    <button class="btn">Buy Now</button>
+                </div>
+                <div class="product-item">
+                    <img src="http://thumbs.dreamstime.com/z/soybeans-2452746.jpg" alt="Soybeans" class="product-img">
+                    <h2>Green Gram</h2>
+                    <p class="price">₹5000 per quintal</p>
+                    <button class="btn">Buy Now</button>
+                </div>
+                <div class="product-item">
+                    <img src="https://goqii.com/blog/wp-content/uploads/coconut-branch.jpg" alt="Soybeans" class="product-img">
+                    <h2>coconut</h2>
+                    <p class="price">₹10,000 per tractor</p>
+                    <button class="btn">Buy Now</button>
+                </div>
+                <div class="product-item">
+                    <img src="https://naads.or.ug/wp-content/uploads/2020/08/groundnut.jpg" alt="Soybeans" class="product-img">
+                    <h2>Ground Nut</h2>
+                    <p class="price">₹4000 per quintal</p>
+                    <button class="btn">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Modal for farmer details -->
+    <div id="farmerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Farmer Details</h2>
+            <p id="farmerDetails"></p>
+        </div>
+    </div>
+    
+    <script src="scripts.js"></script>
+</body>
+</html>
